@@ -6,9 +6,9 @@ I'm looking for **internships** in construction tech, design software or web pro
 
 ## Things I'm building
 
-<img src="./assets/plancraft.svg" width="100%" alt="PlanCraft 3D: enter your plot and budget, get three house plans you can walk through in 3D" />
+<a href="https://github.com/aviral-swastik-pandey/plancraft-3d"><img src="./assets/plancraft.svg" width="100%" alt="PlanCraft 3D: enter your plot and budget, get three house plans you can walk through in 3D" /></a>
 
-**PlanCraft 3D** is made for people building a home in India. You enter the plot size, road side, rooms and budget, and a rule-based planning engine returns three options, each with a 2D plan, a 3D model, a cost estimate and a PDF. It runs entirely in the browser.
+**PlanCraft 3D** is made for people building a home in India. You enter the plot size, road side, rooms and budget, and a rule-based planning engine returns three options, each with a 2D plan, a 3D model, a cost estimate and a PDF. It runs entirely in the browser. **[See the planning engine's code](https://github.com/aviral-swastik-pandey/plancraft-3d)**
 
 `JavaScript` `Three.js` `Blender`
 
