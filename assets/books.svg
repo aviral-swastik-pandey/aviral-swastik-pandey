@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330"><title>Books by age: a 34,000-book library that re-ranks itself around your five favourites</title><style>text{font-family:Arial,Helvetica,sans-serif;font-weight:600}.b{font-weight:900}.k{animation:k 5s ease-in-out infinite}@keyframes k{0%,50%,100%{transform:none}70%{transform:translateX(var(--x))}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><defs><clipPath id="_c"><rect width="1200" height="330" rx="18"/></clipPath></defs><g clip-path="url(#_c)">
+<path fill="#FF6A2B" d="M0 0h1200v330H0z"/><rect x="56" y="44" width="112" height="40" fill="#0B2340" rx="20"/><text x="72" y="73" font-size="25" fill="#FFF1D6" textLength="82" lengthAdjust="spacingAndGlyphs">Live now</text>
+<text x="54" y="178" font-size="97" fill="#0B2340" textLength="504" lengthAdjust="spacingAndGlyphs" class="b">Books by age</text>
+<text x="57" y="228" font-size="30" fill="#0B2340" textLength="456" lengthAdjust="spacingAndGlyphs">A 34,000-book library that re-ranks itself</text>
+<text x="57" y="268" font-size="30" fill="#0B2340" textLength="308" lengthAdjust="spacingAndGlyphs">around your five favourites.</text>
+<g class="k" style="animation-delay:0.00s;--x:-34px"><rect x="765" y="256" width="330" height="37" fill="#0B2340" rx="4"/><path fill="#FFF1D6" d="M787 256h8v37h-8zM1055 256h8v37h-8zM864 272h110v5h-110z"/></g>
+<g class="k" style="animation-delay:0.16s;--x:34px"><rect x="801" y="224" width="290" height="29" fill="#FFF1D6" rx="4"/><path fill="#FF6A2B" d="M823 224h8v29h-8zM1051 224h8v29h-8zM888 236h96v5h-96z"/></g>
+<g class="k" style="animation-delay:0.32s;--x:-34px"><rect x="763" y="186" width="310" height="35" fill="#12A594" rx="4"/><path fill="#0B2340" d="M785 186h8v35h-8zM1033 186h8v35h-8zM856 201h103v5h-103z"/></g>
+<g class="k" style="animation-delay:0.48s;--x:34px"><rect x="815" y="156" width="250" height="27" fill="#FFC233" rx="4"/><path fill="#0B2340" d="M837 156h8v27h-8zM1025 156h8v27h-8zM890 167h83v5h-83z"/></g>
+<g class="k" style="animation-delay:0.64s;--x:-34px"><rect x="784" y="120" width="280" height="33" fill="#0B2340" rx="4"/><path fill="#FFF1D6" d="M806 120h8v33h-8zM1024 120h8v33h-8zM868 134h93v5h-93z"/></g>
+<g class="k" style="animation-delay:0.80s;--x:34px"><rect x="834" y="92" width="220" height="25" fill="#FFF1D6" rx="4"/><path fill="#FF6A2B" d="M856 92h8v25h-8zM1014 92h8v25h-8zM900 102h73v5h-73z"/></g>
+<g class="k" style="animation-delay:0.96s;--x:-34px"><rect x="810" y="60" width="240" height="29" fill="#12A594" rx="4"/><path fill="#0B2340" d="M832 60h8v29h-8zM1010 60h8v29h-8zM882 72h80v5h-80z"/></g>
+<rect x="730" y="296" width="400" height="6" fill="#0B2340" rx="3"/></g></svg>
