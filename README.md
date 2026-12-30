@@ -14,7 +14,7 @@ I'm looking for **internships** in construction tech, design software or web pro
 
 <a href="https://aviral-books.fly.dev"><img src="./assets/books.svg" width="100%" alt="Books by age: a 34,000-book library that re-ranks itself around your five favourites" /></a>
 
-**Books by age** helps you find your next read by age, genre and author. Pick five favourites and every list reorders to match your taste. **[Open the site](https://aviral-books.fly.dev)**
+**Books by age** helps you find your next read by age, genre and author. Pick five favourites and every list reorders to match your taste. **[Open the site](https://aviral-books.fly.dev)** or **[see the server's code](https://github.com/aviral-swastik-pandey/books-by-age)**
 
 `Python` `FastAPI` `Docker` `Fly.io`
 
